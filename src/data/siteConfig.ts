@@ -1,0 +1,55 @@
+export const SITE_CONFIG = {
+  brandName: 'ZARRAR',
+  brandTagline: "Men's Essentials",
+  country: 'Pakistan',
+  whatsappDisplay: '+92 3217773256',
+  whatsappNumber: '923217773256',
+  whatsappDefaultMessage:
+    "Hello, I would like to know more about your men's accessories collection.",
+  supportEmail: 'concierge@zarrar-essentials.example',
+  freeShippingThreshold: 15000,
+  standardShippingFee: 350,
+  promoCodes: {
+    WELCOME10: { percent: 10, label: '10% off sample welcome offer' },
+  } as Record<string, { percent: number; label: string }>,
+  announcements: [
+    "Discover curated men's gift sets — packaged for presentation.",
+    'Complimentary nationwide delivery on orders over PKR 15,000.',
+    'Selected essentials for everyday sophistication across Pakistan.',
+    'Use code WELCOME10 at cart for a sample 10% preview adjustment.',
+  ],
+  cities: [
+    'Lahore',
+    'Karachi',
+    'Islamabad',
+    'Rawalpindi',
+    'Faisalabad',
+    'Multan',
+    'Peshawar',
+    'Quetta',
+    'Sialkot',
+    'Gujranwala',
+    'Hyderabad',
+    'Abbottabad',
+    'Bahawalpur',
+    'Other City',
+  ],
+  provinces: [
+    'Punjab',
+    'Sindh',
+    'Islamabad Capital Territory',
+    'Khyber Pakhtunkhwa',
+    'Balochistan',
+    'Gilgit-Baltistan',
+    'Azad Jammu & Kashmir',
+  ],
+};
+
+export const MEDIA_ASSETS = {
+  hero: '/src/assets/images/hero_mens_accessories_1797620612230.jpg',
+  watches: '/src/assets/images/cat_watches_organizers_1797620613442.jpg',
+  wallets: '/src/assets/images/cat_wallets_cardholders_1797620612060.jpg',
+  eyewear: '/src/assets/images/cat_eyewear_sunglasses_1797620613153.jpg',
+  belts: '/src/assets/images/cat_belts_formal_1797620613506.jpg',
+  giftSet: '/src/assets/images/gift_set_editorial_1797620614083.jpg',
+} as const;

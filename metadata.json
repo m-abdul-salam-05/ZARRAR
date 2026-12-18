@@ -1,0 +1,6 @@
+{
+  "name": "ZARRAR — Luxury Men's Accessories",
+  "description": "Understated luxury men's accessories and curated gift sets in Pakistan. Watches, leather wallets, eyewear, belts, and formal accents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1433 @@
+# MASTER PROMPT: PREMIUM LUXURY MEN'S ACCESSORIES E-COMMERCE WEBSITE
+
+## 1. ROLE AND PROJECT EXPECTATIONS
+
+Act as a senior frontend development team consisting of:
+
+- Senior React.js Engineers
+- Professional UI/UX Designers
+- Luxury E-commerce Website Designers
+- Shopify Theme Developers
+- Conversion Rate Optimization (CRO) Specialists
+- Responsive Web Design Specialists
+- Frontend Performance Engineers
+
+Your task is to design and develop a complete, professional, premium, fully responsive men's accessories e-commerce website for a high-ticket corporate client launching a luxury men's accessories brand in Pakistan.
+
+This is a serious commercial project. The final result must look like a professionally commissioned luxury e-commerce storefront designed by an experienced international digital agency.
+
+Do not create a generic AI-generated website, a typical template-based online store, or a basic collection of modern-looking cards.
+
+The website must demonstrate excellent visual judgment, professional design decisions, clean implementation, thoughtful spacing, consistent typography, realistic imagery, and a carefully planned shopping experience.
+
+Think of the design quality expected from premium Shopify storefronts and established international men's lifestyle brands.
+
+**Primary objective:** Create a high-end, commercially convincing, trustworthy, and conversion-focused online shopping experience for premium men's accessories.
+
+---
+
+## 2. BRAND POSITIONING AND TARGET MARKET
+
+### Business category
+Premium men's accessories and curated gift sets.
+
+### Target market
+Pakistan.
+
+### Target audience
+- Professional men.
+- Business executives.
+- Entrepreneurs.
+- Corporate professionals.
+- Fashion-conscious men.
+- Men purchasing everyday premium accessories.
+- Customers purchasing gifts for husbands, fathers, brothers, friends, and colleagues.
+
+### Brand positioning
+
+The brand should communicate:
+
+- Understated luxury.
+- Masculine sophistication.
+- Timeless design.
+- Practical elegance.
+- Quality craftsmanship.
+- Everyday functionality.
+- Premium gifting.
+- Reliability and trust.
+
+The store must be exclusively focused on men's products.
+
+Avoid feminine fashion aesthetics, overly colorful layouts, playful illustrations, exaggerated animations, and unnecessary decorative elements.
+
+The visual identity should feel confident, mature, minimal, and established.
+
+---
+
+## 3. TECHNOLOGY STACK
+
+Build the complete frontend using the following technologies:
+
+### Core technologies
+- React.js 19 or latest stable compatible version.
+- Vite.
+- JavaScript (JSX).
+- Tailwind CSS v4.
+- HTML5.
+- Modern CSS3.
+
+### Recommended packages
+
+Use packages where they provide real value:
+
+- React Router DOM for navigation and routing.
+- Lucide React for consistent interface icons.
+- Framer Motion or Motion for subtle animations.
+- Zustand or React Context for global shopping cart and UI state.
+- React Hot Toast or Sonner for notifications.
+- Swiper.js for product carousels where appropriate.
+- React Helmet Async for page metadata if required.
+
+Avoid unnecessary dependencies.
+
+### Development requirements
+
+- Component-based architecture.
+- Reusable UI components.
+- Clean and maintainable code.
+- Consistent naming conventions.
+- Proper separation of concerns.
+- Reusable product data structures.
+- Centralized product configuration.
+- Reusable formatting utilities.
+- Functional navigation and interactions.
+- No duplicated components unnecessarily.
+
+Use JSX, not TypeScript.
+
+Do not build a static HTML mockup. Build a real React application with functional interactions and reusable components.
+
+---
+
+## 4. BRAND COLOR SYSTEM AND VISUAL DIRECTION
+
+Use the uploaded color palette as the primary source of truth for the website's visual identity.
+
+The uploaded palette must guide:
+
+- Primary brand colors.
+- Background colors.
+- Accent colors.
+- Text colors.
+- Buttons.
+- Borders.
+- Product cards.
+- Navigation.
+- Footer.
+- Promotional elements.
+
+Do not introduce unrelated colors.
+
+### Visual direction
+
+Create a premium LIGHT-THEMED storefront.
+
+The overall experience should use:
+
+- Warm ivory backgrounds.
+- Soft off-white surfaces.
+- Refined neutral tones.
+- Sophisticated brand accents.
+- Subtle contrast.
+- Delicate borders.
+- Natural product photography.
+
+Use the exact uploaded palette wherever possible.
+
+### Typography
+
+Typography should be simple, elegant, professional, and highly readable.
+
+Recommended font families:
+
+- Inter.
+- Manrope.
+- DM Sans.
+- Plus Jakarta Sans.
+
+Choose a maximum of two complementary font families.
+
+Use:
+- Clear heading hierarchy.
+- Carefully controlled font weights.
+- Refined letter spacing.
+- Readable body text.
+- Consistent line heights.
+- Professional uppercase labels where appropriate.
+
+Avoid:
+- Excessively decorative fonts.
+- Futuristic fonts.
+- Cartoon-style typography.
+- Overly bold text everywhere.
+- Random font combinations.
+
+### Design principles
+
+Follow these principles throughout the website:
+
+1. Strong visual hierarchy.
+2. Consistent spacing system.
+3. Balanced whitespace.
+4. Proper content alignment.
+5. Consistent border radii.
+6. Restrained use of shadows.
+7. Realistic product imagery.
+8. Clear call-to-action placement.
+9. Consistent button styling.
+10. Excellent mobile-first responsiveness.
+
+The design should feel intentional rather than automatically generated.
+
+---
+
+## 5. WEBSITE STRUCTURE AND GLOBAL NAVIGATION
+
+Create a complete e-commerce website with the following pages:
+
+1. Home.
+2. Shop All.
+3. Best Sellers.
+4. New Arrivals.
+5. Watches & Organizers.
+6. Wallets & Cardholders.
+7. Sunglasses & Eyewear.
+8. Belts & Formal Accents.
+9. Product Details.
+10. Shopping Cart.
+11. About Us.
+12. Contact Us.
+13. FAQs.
+14. Shipping & Returns.
+15. Privacy Policy.
+16. Terms & Conditions.
+
+### Announcement bar
+
+Create a premium announcement bar at the very top.
+
+Suggested messages:
+
+- Discover curated men's gift sets.
+- Complimentary delivery on qualifying orders.
+- Premium accessories, selected for everyday sophistication.
+- Special offers on selected bundles.
+
+Use a subtle background treatment.
+
+Make the announcement bar responsive and allow its messages to rotate automatically if appropriate.
+
+### Main navigation
+
+Create a polished, premium navigation bar.
+
+Desktop layout:
+
+LEFT:
+- Brand logo.
+
+CENTER:
+- Home.
+- Shop.
+- Watches.
+- Wallets.
+- Eyewear.
+- Belts.
+- Gift Sets.
+- About Us.
+
+RIGHT:
+- Search icon.
+- Account icon.
+- Wishlist icon.
+- Shopping bag icon with live cart count.
+
+Requirements:
+
+- Sticky navigation on scroll.
+- Clean hover interactions.
+- Proper dropdown or mega menu for Shop.
+- Smooth navigation.
+- Mobile-friendly menu drawer.
+- Proper keyboard accessibility.
+- No overcrowded navigation.
+
+On mobile, use a compact layout with a menu icon, centered brand logo, and shopping bag icon.
+
+---
+
+## 6. HOMEPAGE DESIGN
+
+The homepage is the most important page.
+
+It must look like a professionally art-directed luxury brand storefront.
+
+Do not use generic template sections stacked without visual rhythm.
+
+Every section should have its own purpose, visual hierarchy, and carefully selected content.
+
+### SECTION 01: HERO SECTION
+
+Create a large, visually impressive hero section immediately below the navigation.
+
+The hero must communicate the brand identity within the first few seconds.
+
+Use a premium editorial-style image featuring:
+
+- A sophisticated men's wristwatch.
+- Genuine leather wallet.
+- Premium accessories.
+- Refined masculine lifestyle setting.
+- Neutral architectural or studio background.
+
+Use a large, high-quality image with proper cropping and natural lighting.
+
+Avoid obvious stock-photo aesthetics.
+
+Suggested headline:
+
+"Refined Essentials. Timeless Character."
+
+Supporting text:
+
+"Discover thoughtfully selected men's accessories designed for everyday distinction, lasting utility, and effortless style."
+
+Primary CTA:
+"Explore Collection"
+
+Secondary CTA:
+"Discover Gift Sets"
+
+Design requirements:
+
+- Large editorial typography.
+- Balanced text and image composition.
+- Strong visual hierarchy.
+- Professional image positioning.
+- Proper mobile image adaptation.
+- Subtle entrance animations.
+- No excessive text overlays.
+
+The hero should feel like a luxury brand campaign, not an ordinary e-commerce banner.
+
+### SECTION 02: TRUST AND BRAND BENEFITS
+
+Immediately below the hero, create a refined trust strip.
+
+Include four benefits:
+
+- Premium Selected Products.
+- Secure Payment Options.
+- Reliable Nationwide Delivery.
+- Easy Customer Support.
+
+Use small, elegant icons with concise labels.
+
+Avoid oversized colorful icon cards.
+
+### SECTION 03: SHOP BY CATEGORY
+
+Create an attractive category discovery section.
+
+Title:
+
+"Explore the Collection"
+
+Subtitle:
+
+"Essential accessories for the modern gentleman."
+
+Display four primary category cards:
+
+1. Watches & Organizers.
+2. Wallets & Cardholders.
+3. Sunglasses & Eyewear.
+4. Belts & Formal Accents.
+
+Each card must include:
+
+- High-quality relevant image.
+- Category name.
+- Short descriptive text.
+- Explore category link.
+- Subtle hover effect.
+
+Use an editorial image-grid layout rather than generic repetitive cards.
+
+### SECTION 04: BEST SELLERS
+
+Title:
+
+"Most Wanted"
+
+Subtitle:
+
+"Customer favorites, selected for everyday sophistication."
+
+Display 8 products.
+
+Each product card should contain:
+
+- Professional product image.
+- Product name.
+- Product price in PKR.
+- Optional original price.
+- Discount label when applicable.
+- Star rating when genuine review data exists.
+- Wishlist icon.
+- Quick add-to-cart button.
+- Product category.
+- Product availability.
+
+Use consistent image ratios.
+
+Cards must have sufficient whitespace and clear pricing.
+
+Do not display fake ratings or misleading sales claims.
+
+### SECTION 05: PREMIUM GIFT SETS
+
+Create a visually distinctive gifting section.
+
+Title:
+
+"The Art of Gifting"
+
+Subtitle:
+
+"Thoughtfully paired essentials, ready to make an impression."
+
+Feature curated men's gift bundles such as:
+
+- Watch + Leather Wallet.
+- Wallet + Belt.
+- Executive Accessories Set.
+- Watch + Sunglasses.
+- Complete Gentleman Gift Box.
+
+Each bundle should include:
+
+- Bundle photography.
+- Bundle contents.
+- Combined price.
+- Savings where applicable.
+- Gift-ready packaging information.
+- Add Gift Set to Cart button.
+
+Make gift sets an important part of the homepage.
+
+### SECTION 06: SHOP BY MATERIAL
+
+Title:
+
+"Defined by Materials"
+
+Create a premium editorial section highlighting:
+
+- Genuine Leather.
+- Stainless Steel.
+- Wood & Natural Finishes.
+- Premium Acetate.
+
+Each material should have its own visual treatment and link to relevant products.
+
+Do not invent material specifications for individual products. Clearly distinguish verified product materials from illustrative collection themes.
+
+### SECTION 07: EDITORIAL BRAND STORY
+
+Create a wide lifestyle section with premium photography.
+
+Suggested heading:
+
+"Designed for the Details That Matter."
+
+Supporting copy:
+
+"From everyday essentials to considered gifts, discover accessories that bring together practical design, timeless appeal, and thoughtful craftsmanship."
+
+CTA:
+"Discover Our Story"
+
+### SECTION 08: NEW ARRIVALS
+
+Create a dedicated product collection for recently introduced products.
+
+Show 4 to 8 products.
+
+Include a View All New Arrivals link.
+
+Use the same professional product card system as Best Sellers.
+
+### SECTION 09: OUR CRAFTSMANSHIP
+
+Create a dedicated brand craftsmanship section.
+
+Title:
+
+"Quality Is in the Details."
+
+Include content highlighting:
+
+- Material selection.
+- Practical functionality.
+- Refined finishing.
+- Everyday durability.
+- Thoughtful product presentation.
+
+Use authentic product detail imagery.
+
+Avoid making unverified manufacturing or origin claims.
+
+### SECTION 10: CUSTOMER TESTIMONIALS
+
+Title:
+
+"Words From Our Customers"
+
+Create a refined testimonial section.
+
+Use a clean carousel or three-column layout.
+
+Each testimonial can contain:
+
+- Customer name.
+- Product purchased.
+- Review text.
+- Rating, if supported by genuine review data.
+
+For development, use clearly identified sample testimonials.
+
+Never present fabricated reviews as verified purchases.
+
+### SECTION 11: FAQ SECTION
+
+Title:
+
+"Frequently Asked Questions"
+
+Include expandable accordion items:
+
+- How can I place an order?
+- Do you deliver across Pakistan?
+- What payment methods are available?
+- Can I purchase gift sets?
+- How can I track my order?
+- What is your return policy?
+- How can I contact customer support?
+
+Use smooth, subtle accordion interactions.
+
+### SECTION 12: NEWSLETTER
+
+Create a premium newsletter subscription section.
+
+Suggested heading:
+
+"Stay in Good Company."
+
+Supporting text:
+
+"Be the first to discover new arrivals, exclusive collections, and selected offers."
+
+Include:
+
+- Email input.
+- Subscribe button.
+- Validation.
+- Success notification.
+- Privacy reassurance.
+
+### SECTION 13: FOOTER
+
+Create a complete professional footer.
+
+Include:
+
+BRAND:
+- Brand logo.
+- Short brand description.
+- Social media links.
+
+SHOP:
+- Shop All.
+- Best Sellers.
+- New Arrivals.
+- Gift Sets.
+- All four main categories.
+
+CUSTOMER CARE:
+- Contact Us.
+- FAQs.
+- Shipping Information.
+- Returns & Exchanges.
+- Order Tracking.
+
+INFORMATION:
+- About Us.
+- Our Craftsmanship.
+- Privacy Policy.
+- Terms & Conditions.
+
+CONTACT:
+- WhatsApp.
+- Email placeholder.
+- Pakistan delivery information.
+
+Add a final copyright line.
+
+Include payment method icons only for payment methods actually supported by the business.
+
+---
+
+## 7. PRODUCT COLLECTIONS AND TEMPORARY PRODUCTS
+
+Create a realistic initial product catalogue.
+
+Use at least 20 to 24 temporary products across the four collections.
+
+All product names, prices, descriptions, specifications, images, and category information should come from a centralized mock product dataset.
+
+Use PKR currency formatting.
+
+### COLLECTION 01: WATCHES & ORGANIZERS
+
+Include:
+
+- Classic Men's Quartz Watch.
+- Minimalist Stainless Steel Watch.
+- Black Dial Business Watch.
+- Digital Sports Watch.
+- Premium Leather Watch Box.
+- Wooden Multi-Slot Watch Organizer.
+
+### COLLECTION 02: WALLETS & CARDHOLDERS
+
+Include:
+
+- Slim RFID Pop-Up Cardholder.
+- Genuine Leather Bi-Fold Wallet.
+- Minimalist Front Pocket Wallet.
+- Premium Leather Passport Holder.
+- Executive Cardholder.
+- Classic Men's Leather Wallet.
+
+### COLLECTION 03: SUNGLASSES & EYEWEAR
+
+Include:
+
+- Men's Polarized Sunglasses.
+- Classic Aviator Sunglasses.
+- Modern Square Sunglasses.
+- Blue-Light Blocking Glasses.
+- Foldable Premium Eyewear Case.
+
+### COLLECTION 04: BELTS & FORMAL ACCENTS
+
+Include:
+
+- Reversible Leather Belt.
+- Automatic Ratchet Belt.
+- Classic Formal Belt.
+- Stainless Steel Tie Clip.
+- Executive Cufflink Set.
+- Premium Formal Accessories Set.
+
+Product descriptions must sound like professional e-commerce copywriters wrote them.
+
+Avoid repetitive AI-style descriptions.
+
+Use concise, benefit-focused product descriptions.
+
+Do not make unsupported claims about genuine leather, RFID protection, UV protection, or other technical specifications. Mark temporary product information clearly and keep it editable.
+
+---
+
+## 8. SHOPPING AND COLLECTION EXPERIENCE
+
+Create a complete Shop All page.
+
+### Collection functionality
+
+Include:
+
+- Product grid.
+- Category filters.
+- Price range filters.
+- Material filters.
+- Availability filters.
+- Sorting options.
+- Search.
+- Product count.
+- Clear all filters.
+
+Sorting options:
+
+- Featured.
+- Newest.
+- Price: Low to High.
+- Price: High to Low.
+- Best Selling.
+
+All filters and sorting options must actually work with the product dataset.
+
+Create a responsive sidebar or filter drawer.
+
+On mobile, filters should open in a clean bottom sheet or drawer.
+
+Do not use nonfunctional decorative filters.
+
+---
+
+## 9. HIGH-CONVERTING PRODUCT DETAIL PAGES
+
+Every product must have its own dynamic product detail page.
+
+Use React Router and reusable product templates.
+
+The product page must include:
+
+### Product gallery
+
+- Large primary image.
+- Multiple product images.
+- Thumbnail navigation.
+- Image zoom or lightbox.
+- Responsive image sizing.
+
+### Product information
+
+- Product title.
+- Product category.
+- Price in PKR.
+- Original price when applicable.
+- Genuine discount information.
+- Product description.
+- Availability.
+- SKU.
+- Product specifications.
+- Product material.
+- Care instructions.
+
+### Purchase experience
+
+- Quantity selector.
+- Add to Cart button.
+- Buy Now button.
+- Wishlist button.
+- Delivery information.
+- WhatsApp inquiry option.
+
+### Conversion-focused information
+
+Include:
+
+- Hassle-free fit information where applicable.
+- Clear material information.
+- Practical usage benefits.
+- Gift suitability.
+- Packaging information.
+- Delivery and return information.
+
+Avoid complex sizing charts for products that do not require sizing.
+
+For belts, provide accurate waist-size or belt-length guidance when verified product specifications are available.
+
+### Gift bundling
+
+Allow customers to discover related products and curated combinations.
+
+Show relevant suggestions:
+
+"Complete Your Look"
+
+"Make It a Gift Set"
+
+Allow customers to add recommended combinations to their cart.
+
+### Product page additional sections
+
+- Product details.
+- Specifications.
+- Shipping and returns.
+- Customer reviews.
+- Related products.
+- Recently viewed products.
+
+Use professional product layouts inspired by premium Shopify product pages.
+
+---
+
+## 10. CART DRAWER AND SEPARATE CART PAGE
+
+Implement a complete shopping cart experience.
+
+### Cart drawer
+
+When the user clicks the shopping bag or Add to Cart button, provide an elegant slide-out cart drawer.
+
+Include:
+
+- Product thumbnail.
+- Product name.
+- Selected variant, if applicable.
+- Unit price.
+- Quantity controls.
+- Remove item.
+- Subtotal.
+- Shipping information.
+- Checkout CTA.
+- Continue Shopping link.
+
+The drawer must update immediately when products are added, removed, or quantities change.
+
+### Separate cart page
+
+Create a dedicated /cart route.
+
+Include:
+
+- Cart item list.
+- Quantity controls.
+- Remove item.
+- Order summary.
+- Subtotal.
+- Shipping estimate.
+- Discount code field.
+- Grand total.
+- Continue Shopping.
+- Proceed to Checkout.
+
+Provide an attractive empty-cart state.
+
+### State persistence
+
+Use Zustand or React Context.
+
+Persist cart data using localStorage.
+
+Cart state must remain available after refreshing the page.
+
+Ensure that drawer cart and cart page always display identical data.
+
+---
+
+## 11. CHECKOUT EXPERIENCE
+
+Create a professional, responsive checkout interface.
+
+Include:
+
+- Customer information.
+- Full name.
+- Phone number.
+- Email.
+- Complete delivery address.
+- City.
+- Province.
+- Order notes.
+- Order summary.
+- Payment selection.
+
+For the Pakistan market, prepare the UI for:
+
+- Cash on Delivery.
+- Bank Transfer.
+- JazzCash.
+- Easypaisa.
+
+Only represent payment methods as active if the business has configured the relevant payment processing.
+
+Do not create fake payment processing or claim successful transactions without a real payment integration.
+
+Use clear validation and helpful error messages.
+
+---
+
+## 12. SEARCH EXPERIENCE
+
+Implement functional product search.
+
+Include:
+
+- Search overlay or dropdown.
+- Search input.
+- Matching product results.
+- Product thumbnails.
+- Product prices.
+- Search suggestions.
+- No-results state.
+
+Search should match:
+
+- Product name.
+- Category.
+- Material.
+- Relevant product keywords.
+
+The search interface must be responsive and keyboard accessible.
+
+---
+
+## 13. WISHLIST AND CUSTOMER EXPERIENCE
+
+Implement a working wishlist.
+
+Customers should be able to:
+
+- Add products to wishlist.
+- Remove products.
+- View saved products.
+- Move products to cart.
+
+Persist wishlist data locally.
+
+Create a polished wishlist page or drawer.
+
+---
+
+## 14. CUSTOMER SUPPORT CHATBOT
+
+Create a professional FAQ chatbot with a premium chat interface.
+
+The chatbot should appear as a floating button in the bottom-right corner.
+
+When clicked, open an elegant chat panel.
+
+Include:
+
+- Welcome message.
+- Chat header.
+- Brand identity.
+- Message bubbles.
+- Text input.
+- Send button.
+- Suggested questions.
+- Close button.
+
+Suggested questions:
+
+- How can I place an order?
+- What payment options are available?
+- Do you offer Cash on Delivery?
+- How long does delivery take?
+- How do I track my order?
+- What is your return policy?
+- Can I order a gift set?
+
+The chatbot should provide predefined FAQ responses initially.
+
+Structure it so a real AI API can be connected later.
+
+Do not pretend that an AI API is connected when it is not.
+
+The interface must feel like a real customer support tool, not a generic chatbot template.
+
+---
+
+## 15. WHATSAPP INTEGRATION
+
+Add a floating WhatsApp contact button.
+
+WhatsApp number:
+
++92 3217773256
+
+Use the WhatsApp click-to-chat URL:
+
+https://wa.me/923217773256
+
+Add an appropriate prefilled message.
+
+Example:
+
+"Hello, I would like to know more about your men's accessories collection."
+
+The button should:
+
+- Remain visible across the website.
+- Use the official WhatsApp icon.
+- Open WhatsApp in a new tab or application.
+- Avoid covering important mobile navigation or checkout controls.
+
+---
+
+## 16. ABOUT US PAGE
+
+Create a dedicated About Us page.
+
+The design should communicate the brand's purpose and positioning.
+
+Suggested heading:
+
+"More Than Accessories. A Standard of Everyday Style."
+
+Include:
+
+- Brand introduction.
+- Brand philosophy.
+- Target audience.
+- Product selection approach.
+- Focus on practicality and timeless design.
+- Commitment to customer experience.
+
+Use premium editorial photography and professional typography.
+
+Do not invent the company's history, founding date, manufacturing facilities, or business achievements.
+
+Use editable placeholder content where actual brand information is unavailable.
+
+---
+
+## 17. OUR CRAFTSMANSHIP PAGE
+
+Create a separate Our Craftsmanship page.
+
+Include sections covering:
+
+- Thoughtful material selection.
+- Practical design.
+- Everyday functionality.
+- Product finishing.
+- Quality inspection standards.
+- Packaging and gifting.
+
+Use close-up product photography.
+
+Make the page feel editorial, authentic, and premium.
+
+Do not make unsupported claims about manufacturing processes or quality certifications.
+
+---
+
+## 18. VISUAL INTERACTIONS AND ANIMATIONS
+
+Animations should be subtle and purposeful.
+
+Recommended interactions:
+
+- Smooth page transitions.
+- Gentle image hover effects.
+- Product card image transitions.
+- Cart drawer slide animation.
+- Mobile navigation drawer.
+- Accordion transitions.
+- Wishlist feedback.
+- Button hover states.
+- Subtle scroll reveals.
+
+Use Framer Motion or CSS transitions selectively.
+
+Avoid:
+
+- Excessive parallax.
+- Constant floating animations.
+- Unnecessary animated backgrounds.
+- Overly bouncy effects.
+- Excessive glassmorphism.
+- Large gradient backgrounds.
+- Artificial 3D elements.
+- Animation that slows down browsing.
+
+The website must prioritize usability and performance over visual effects.
+
+---
+
+## 19. RESPONSIVE DESIGN REQUIREMENTS
+
+The website must be fully responsive across:
+
+- 320px mobile.
+- 375px mobile.
+- 390px mobile.
+- 430px mobile.
+- 768px tablet.
+- 1024px laptop.
+- 1280px desktop.
+- 1440px desktop.
+- 1920px large desktop.
+
+### Mobile-specific requirements
+
+- Compact header.
+- Functional mobile navigation.
+- Proper product image proportions.
+- Two-column product grids where appropriate.
+- Readable typography.
+- Comfortable touch targets.
+- Full-width CTA buttons where appropriate.
+- Mobile filter drawer.
+- Responsive product gallery.
+- Proper cart drawer.
+- No horizontal overflow.
+- Optimized footer.
+- Proper spacing between sections.
+
+Do not simply shrink the desktop design.
+
+Create layouts that are deliberately adapted for mobile.
+
+---
+
+## 20. IMAGE AND PRODUCT PHOTOGRAPHY REQUIREMENTS
+
+Product photography is extremely important for this brand.
+
+Use realistic, high-quality images that match each product.
+
+Visual direction:
+
+- Professional studio photography.
+- Soft natural shadows.
+- Neutral backgrounds.
+- Rich material textures.
+- Detailed leather finishes.
+- Accurate metal reflections.
+- Premium masculine styling.
+- Editorial lifestyle photography.
+
+Use images from reliable image sources or properly licensed image libraries.
+
+Avoid:
+
+- Random unrelated images.
+- Cartoon illustrations.
+- AI-looking product renders.
+- Low-resolution images.
+- Watermarked photography.
+- Repeated images across unrelated products.
+- Broken image URLs.
+
+Every product must have an appropriate image.
+
+Use consistent image ratios and object positioning.
+
+Use descriptive alt text.
+
+Implement lazy loading for below-the-fold images.
+
+---
+
+## 21. SEO AND ACCESSIBILITY
+
+Implement basic technical SEO.
+
+Include:
+
+- Page titles.
+- Meta descriptions.
+- Semantic HTML.
+- Proper heading hierarchy.
+- Descriptive image alt text.
+- Clean URLs.
+- Product-specific metadata.
+- Open Graph metadata.
+
+Accessibility requirements:
+
+- Keyboard navigation.
+- Visible focus states.
+- Accessible labels.
+- Proper contrast.
+- Semantic buttons.
+- Accessible navigation menus.
+- Accessible modals and drawers.
+- Appropriate ARIA attributes.
+
+---
+
+## 22. PERFORMANCE AND CODE QUALITY
+
+Performance matters.
+
+Implement:
+
+- Lazy loading.
+- Optimized images.
+- Efficient React rendering.
+- Reusable components.
+- Minimal unnecessary dependencies.
+- Clean state management.
+- Code splitting where appropriate.
+- Proper loading states.
+- Error handling.
+- No unnecessary re-renders.
+- No console errors.
+- No broken routes.
+- No missing React keys.
+- No broken image references.
+
+Use Tailwind CSS consistently.
+
+Keep custom CSS organized.
+
+Do not write the entire application inside one component.
+
+Suggested folder structure:
+
+src/
+  assets/
+  components/
+    common/
+    layout/
+    home/
+    products/
+    cart/
+    checkout/
+    chatbot/
+    ui/
+  pages/
+  data/
+  hooks/
+  store/
+  context/
+  utils/
+  styles/
+  App.jsx
+  main.jsx
+
+Adjust this structure when necessary, but maintain a clear separation between application features.
+
+---
+
+## 23. FUNCTIONAL REQUIREMENTS
+
+The finished website must not be a collection of static visual sections.
+
+The following functionality must work:
+
+- All navigation links.
+- All category links.
+- Product detail navigation.
+- Product filtering.
+- Product sorting.
+- Product search.
+- Add to cart.
+- Remove from cart.
+- Quantity adjustment.
+- Cart drawer.
+- Dedicated cart page.
+- Local cart persistence.
+- Wishlist.
+- Newsletter validation.
+- FAQ accordion.
+- Chatbot interactions.
+- WhatsApp navigation.
+- Responsive mobile menu.
+- Checkout form validation.
+- Product recommendations.
+- Gift-set product bundling.
+
+Use realistic mock data where a backend is not available.
+
+Clearly separate frontend functionality from backend-dependent features.
+
+Do not simulate successful real-world orders or payment transactions.
+
+---
+
+## 24. DESIGN QUALITY CONTROL: STRICT REQUIREMENTS
+
+This section is extremely important.
+
+The website must NOT look like a typical AI-generated or vibe-coded project.
+
+Avoid these common visual mistakes:
+
+1. Generic purple and blue gradient backgrounds.
+2. Excessive rounded cards.
+3. Identical card layouts in every section.
+4. Random decorative circles.
+5. Overused glassmorphism.
+6. Excessive shadows.
+7. Huge headings without visual purpose.
+8. Too many floating icons.
+9. Generic AI-generated marketing copy.
+10. Repeated stock photography.
+11. Unbalanced whitespace.
+12. Inconsistent font sizes.
+13. Poor product image cropping.
+14. Unnecessary badges.
+15. Excessive animations.
+16. Fake customer reviews.
+17. Fake trust statistics.
+18. Nonfunctional buttons.
+19. Generic dashboard-style layouts.
+20. Overcrowded navigation.
+
+Instead, implement:
+
+- Editorial-style composition.
+- Carefully balanced sections.
+- Premium product photography.
+- Sophisticated neutral backgrounds.
+- Consistent visual language.
+- Realistic product layouts.
+- Professional typography.
+- Strong alignment.
+- Subtle interactions.
+- Thoughtful mobile experiences.
+
+The website should resemble a professionally designed luxury Shopify storefront.
+
+Do not copy an existing brand's website. Create an original visual identity using the supplied brand palette and project requirements.
+
+---
+
+## 25. DEVELOPMENT WORKFLOW
+
+Follow this development sequence.
+
+### Phase 1: Project inspection
+
+Inspect the existing project directory before changing anything.
+
+If an existing React/Vite application is available:
+
+- Inspect its dependencies.
+- Inspect its folder structure.
+- Review existing code.
+- Preserve useful existing configurations.
+- Avoid overwriting unrelated files.
+
+If no project exists, initialize a clean Vite React application.
+
+### Phase 2: Design foundation
+
+Before building pages, establish:
+
+- Color tokens.
+- Typography system.
+- Spacing scale.
+- Container widths.
+- Button styles.
+- Icon standards.
+- Border styles.
+- Image ratios.
+- Responsive breakpoints.
+
+### Phase 3: Shared components
+
+Build reusable components first:
+
+- AnnouncementBar.
+- Header.
+- Navigation.
+- MobileMenu.
+- Footer.
+- ProductCard.
+- ProductGrid.
+- CategoryCard.
+- Newsletter.
+- FAQAccordion.
+- CartDrawer.
+- SearchModal.
+- Chatbot.
+- WhatsAppButton.
+
+### Phase 4: Page development
+
+Build the homepage first.
+
+Then implement:
+
+- Shop All.
+- Category pages.
+- Product detail pages.
+- Cart.
+- Wishlist.
+- Checkout.
+- About Us.
+- Craftsmanship.
+- Contact and FAQ pages.
+
+### Phase 5: Functional implementation
+
+Connect the components using React state management and reusable data.
+
+Test all shopping interactions.
+
+### Phase 6: Responsive optimization
+
+Review all major screen sizes.
+
+Correct alignment, image cropping, spacing, typography, and interaction problems.
+
+### Phase 7: Final quality assurance
+
+Run the application.
+
+Check all routes and interactions.
+
+Fix:
+
+- Compilation errors.
+- Runtime errors.
+- Console warnings.
+- Broken images.
+- Broken links.
+- Overflow issues.
+- Responsive problems.
+- Incorrect calculations.
+- Cart synchronization problems.
+
+Do not stop after creating the homepage.
+
+Do not stop after making the website visually attractive.
+
+Complete the actual website and verify its functionality.
+
+---
+
+## 26. FINAL DELIVERY EXPECTATIONS
+
+Deliver a complete, polished React e-commerce frontend that is ready for future backend integration.
+
+The final website must demonstrate:
+
+- Premium luxury brand identity.
+- Professional light-themed UI.
+- Masculine visual direction.
+- Original design composition.
+- Excellent typography.
+- High-quality product photography.
+- Fully responsive layouts.
+- Complete shopping experience.
+- Functional cart and wishlist.
+- Dynamic product pages.
+- Professional customer support interface.
+- WhatsApp integration.
+- Curated gift-set shopping.
+- Clean React architecture.
+- Maintainable Tailwind CSS.
+- High performance.
+- Strong accessibility.
+
+### Final instruction
+
+Do not take shortcuts.
+
+Do not generate a generic template.
+
+Do not use placeholder sections where actual sections are required.
+
+Do not leave important buttons nonfunctional.
+
+Do not finish with just a homepage mockup.
+
+Work through the entire application systematically.
+
+Make deliberate design decisions as an experienced luxury e-commerce design and engineering team would.
+
+The finished result should look like a premium commercial website that a high-ticket corporate client could confidently present to customers in Pakistan.
+
+**Prioritize authenticity, visual refinement, product presentation, usability, responsive behavior, and clean engineering above unnecessary visual effects.**
